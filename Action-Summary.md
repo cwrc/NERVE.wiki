@@ -6,7 +6,7 @@
 <li>#epsNext.click
 <li>#epsPrev.click
 <li>**'GO' Button:**  Part of the entity dialog, when clicked, the GO button will open the link in a new tab/window.
-<li>#menuClear
+<li>**View -> Clear All:** This menu item is for debugging and it will clear the document and all locally stored variables.  It does **NOT** clear the browser cache.
 <li>#menuClose
 <li>#menuCopy
 <li>#menuFind
