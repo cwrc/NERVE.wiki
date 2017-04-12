@@ -1,5 +1,5 @@
 <ul>
-<li>#dictAdd
+<li>Dictionary Add Button:  Part of the entity dialog, this button is only visible when an entity is selected and it is not currently in the custom dictionary.
 <li>#dictRemove
 <li>#dictUpdate
 <li>#entityPanel
