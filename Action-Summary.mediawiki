@@ -22,9 +22,5 @@
 <li><b>Action -> Untag:</b> Shortcut Ctrl-R.  Deprecated shortcut delete/backspace.  Remove all surrounding tags and contained attributes from all selected tagged entities.
 <li><b>Action -> Find:</b> Shortcut Ctrl-F.  Clear the search text box, and fill it with any selected text, or the last selected tagged entity text.  Then, select the first instance of this text.  If the found text is part of a tagged entity then select that tagged entity placing it's values into the entity dialog.
 <li><b>Entity Dialog Input:</b> Any time the 'tag name', 'entity text', 'standard label', or 'link' values in the entity dialog change, all selected tagged entities will have their respective values updated.
-<li>#txtEntity.input
-<li>#txtLemma.input
-<li>#txtLink.input
-<li>.taggedentity
-<li>.taggedentity.dblclick
+<li><b>Clicking on a Tagged Entity:</b>  Clicking on a tagged entity will clear all currently selected tagged entities unless the control/command key is pressed.  If the control/command key is pressed then the tagged entity is added to the internal list currently selected tagged entities, which is indicated to the user by the entity background changing to yellow.  The values in the entity dialog will be changed to the last selected tagged entity.  If a entity dialog value is not homogenous across all selected tagged entitis the background of the offending value will be pink.
 </ul>
