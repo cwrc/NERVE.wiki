@@ -12,16 +12,16 @@
 <li>#menuFind
 <li><b>Action -> Merge:</b> Shortcut Ctrl-M.  If all selected tagged entities share a common parent, this action merges them into a single entity. The values of this entity will be those found in the entity dialog prior to this action taking place.
 <li><b>File -> Open:</b> Shortcut Ctrl-O.  Presents the open file dialog from which a file on the users local machine can be translated by the server and becomes the currently open document.
+<li><b>Action-> Undo:</b> Shortcut Ctrl-Z.  Un-perform the last action.  This is unavailable on a newly loaded document.
 <li><b>Action-> Redo:</b> Shortcut Ctrl-Y.  Re-performs the last 'undone' action.  This is unavailbe if a new action has taken place since the last 'undone' action.
-<li><b>View -> Clear All</b>This menu item is for debugging and it will clear the document and all locally stored variables.  It does <b>NOT</b> clear the browser cache.
-<li>#menuSave
-<li>#menuSelectLemma
-<li>#menuTag
-<li>#menuTags
-<li>#menuUndo
-<li>#menuUntag
-<li>#searchDialog
-<li>#selectTagName.input
+<li><b>View -> Clear All:</b> This menu item is for debugging and it will clear the document and all locally stored variables.  It does <b>NOT</b> clear the browser cache.
+<li><b>File -> Save:</b>  Shortcut Ctrl-S.  Opens up the save file dialog allowing the user to choose a location for the document.   The document will be converted to XML and have default attribute values filled in, if they do not currently contain a value.
+<li><b>Action -> Select by Lemma:</b>  Also: double click a tagged entity.  Select all entities that have a 'standard label' value that matches the 'standard label' value in the entity dialog.  In the case of a double click the first click fills the dialog with the values of the clicked tagged entity.
+<li><b>Action -> Tag:</b>  Shortcut Ctrl-E.  Create a new tagged entity out of the currently selected text.  This tagged entity must be valid in the schema and not span xml tags.
+<li><b>View -> Show Tags:</b>  Show or Hide all xml tags.
+<li><b>Action -> Untag:</b> Shortcut Ctrl-R.  Deprecated shortcut delete/backspace.  Remove all surrounding tags and contained attributes from all selected tagged entities.
+<li><b>Action -> Find:</b> Shortcut Ctrl-F.  Clear the search text box, and fill it with any selected text, or the last selected tagged entity text.  Then, select the first instance of this text.  If the found text is part of a tagged entity then select that tagged entity placing it's values into the entity dialog.
+<li><b>Entity Dialog Input:</b> Any time the 'tag name', 'entity text', 'standard label', or 'link' values in the entity dialog change, all selected tagged entities will have their respective values updated.
 <li>#txtEntity.input
 <li>#txtLemma.input
 <li>#txtLink.input
