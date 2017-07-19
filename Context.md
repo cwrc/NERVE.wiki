@@ -1,4 +1,4 @@
-The **context** file tells the encoder, decoder, and user interface how to behave with a given file.  The context file is formatted as a JSON file.  The remainder of this page will detail what attributes are looked for in the context file.  extraneous attributes are ignored.
+The **context** file tells the encoder, decoder, and user interface how to behave with a given xml source file.  The context file is formatted as a JSON file.  The remainder of this page will detail what attributes are looked for in the context file.  extraneous attributes are ignored.
 
 First level attributes:
 * name:string -- The name of the context, mostly arbitrary.
