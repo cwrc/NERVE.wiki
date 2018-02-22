@@ -35,46 +35,6 @@ TagInfo:
             "idAttribute"    : "annotationId",    # the attribute to place the uid in (not currently in use)
             # default attribute values to place in xml if not otherwise specified
             "defaults"       : {"TITLETYPE": "MONOGRAPHIC"}                 
-        },
-        {
-            "name"           : "DATE",
-            "dictionary"     : "",
-            "lemmaAttribute" : "REG",
-            "linkAttribute"  : "",
-            "nerMap"         : "",
-            "dialog"         : "DATE",
-            "idAttribute"    : "",
-            "defaults"       : {}
-        },
-        {
-            "name"           : "PLACE",
-            "dictionary"     : "PLACE",
-            "lemmaAttribute" : "REG",
-            "linkAttribute"  : "REF",
-            "nerMap"         : "LOCATION",
-            "dialog"         : "PLACE",
-            "idAttribute"    : "annotationId",
-            "defaults"       : {}
-        },
-        {
-            "name"           : "NAME",
-            "dictionary"     : "PERSON",
-            "lemmaAttribute" : "STANDARD",
-            "linkAttribute"  : "REF",
-            "nerMap"         : "PERSON",
-            "dialog"         : "PERSON",
-            "idAttribute"    : "annotationId",
-            "defaults"       : {}
-        },
-        {
-            "name"           : "TITLE",
-            "dictionary"     : "TITLE",
-            "lemmaAttribute" : "REG",
-            "linkAttribute"  : "REF",
-            "nerMap"         : "",
-            "dialog"         : "TITLE",
-            "idAttribute"    : "annotationId",
-            "defaults"       : {"TITLETYPE": "MONOGRAPHIC"}
         }
     ],
     "styles" : [
