@@ -26,14 +26,15 @@ TagInfo:
     ],
     "tags" : [ # an array of valid entity tags.
         {
-            "name"           : "ORGNAME",      # the actual tag name value as it appears in xml
-            "dictionary"     : "ORGANIZATION", # the catagory found in the mysql linking database
-            "lemmaAttribute" : "STANDARD",     # the lemma attribute as found in xml
-            "linkAttribute"  : "REF",          # the link attribute as found in xml
-            "nerMap"         : "ORGANIZATION", # the tag name as returned by standford ner
-            "dialog"         : "ORGANIZATION", # the function to call from the cwrc dialogs
-            "idAttribute"    : "annotationId", # the attribute to place the uid in (not currently in use)
-            "defaults"       : {}              # default attribute values to place in xml if not otherwise specified
+            "name"           : "ORGNAME",         # the actual tag name value as it appears in xml
+            "dictionary"     : "ORGANIZATION",    # the catagory found in the mysql linking database
+            "lemmaAttribute" : "STANDARD",        # the lemma attribute as found in xml
+            "linkAttribute"  : "REF",             # the link attribute as found in xml
+            "nerMap"         : "ORGANIZATION",    # the tag name as returned by standford ner
+            "dialog-method"  : "popSearchPerson", # the function to call from the cwrc dialogs
+            "idAttribute"    : "annotationId",    # the attribute to place the uid in (not currently in use)
+            # default attribute values to place in xml if not otherwise specified
+            "defaults"       : {"TITLETYPE": "MONOGRAPHIC"}                 
         },
         {
             "name"           : "DATE",
