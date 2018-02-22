@@ -31,6 +31,7 @@ TagInfo:
             "lemmaAttribute" : "STANDARD",        # the lemma attribute as found in xml
             "linkAttribute"  : "REF",             # the link attribute as found in xml
             "nerMap"         : "ORGANIZATION",    # the tag name as returned by standford ner
+            "dialog"         : "PERSON",          # DEPRECATED  
             "dialog-method"  : "popSearchPerson", # the function to call from the cwrc dialogs
             "idAttribute"    : "annotationId",    # the attribute to place the uid in (not currently in use)
             # default attribute values to place in xml if not otherwise specified
