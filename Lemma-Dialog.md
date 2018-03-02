@@ -15,6 +15,9 @@
 
 _1. Behaviour of drag is fairly simple to modify._
 
+### Posible Features
+* Shift click a lemma button will add all relevent entities to the currently selected entities.
+
 ### Known Bugs
 * Changing the link of a member does not change the link in the lemma button.  Subsequent insertions into the button will not copy link values.
 * Changing the tag value of an entity when that category is not selected causes a lemma button to appear.
