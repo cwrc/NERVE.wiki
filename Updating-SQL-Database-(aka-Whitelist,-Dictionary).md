@@ -3,7 +3,9 @@
         entity varchar(255) NOT NULL,
         lemma varchar(255) NOT NULL,
         link varchar(255) NOT NULL,
-        tag varchar(255) NOT NULL
+        tag varchar(255) NOT NULL,
+        source varchar(255) NOT NULL,
+        constraint pk primary key(lemma, tag, source)
     );
 
 # Importing CSV files
