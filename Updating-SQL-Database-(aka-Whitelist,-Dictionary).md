@@ -7,6 +7,7 @@
         source varchar(255) NOT NULL,
         constraint pk primary key(lemma, tag, source)
     );
+    CREATE INDEX iEntity ON dictionary_name (entity(32));
 
 # Importing CSV files
     LOAD DATA LOCAL INFILE 'file.csv' INTO TABLE t1 
