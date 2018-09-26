@@ -3,8 +3,8 @@
         entity varchar(255) NOT NULL,
         lemma varchar(255) NOT NULL,
         link varchar(255) NOT NULL,
-        tag varchar(255) NOT NULL,
-        source varchar(255) NOT NULL,
+        tag varchar(32) NOT NULL,
+        source varchar(64) NOT NULL,
         constraint pk primary key(lemma, tag, source)
     );
     CREATE INDEX iEntity ON dictionary_name (entity);
