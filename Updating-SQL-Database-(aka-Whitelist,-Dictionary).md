@@ -1,10 +1,10 @@
 # Create a new whitelist
     CREATE TABLE dictionary_name (
         entity varchar(255) NOT NULL,
-        lemma varchar(255) NOT NULL,
+        lemma varchar(128) NOT NULL,
         link varchar(255) NOT NULL,
-        tag varchar(32) NOT NULL,
-        source varchar(64) NOT NULL,
+        tag varchar(16) NOT NULL,
+        source varchar(16) NOT NULL,
         constraint pk primary key(lemma, tag, source)
     );
     CREATE INDEX iEntity ON dictionary_name (entity);
