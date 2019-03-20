@@ -17,6 +17,10 @@
 
 If a file contains commas in any of the values, then save as a tab deliminated file and switch ',' to '\t'.
 
+# dictionary list
+create table dictionaries (name VARCHAR(64));
+insert into dictionaries (dictionary_name);
+
 # Other helpfull mysql commands
 ### Rename a table
      rename table name_before to name_after;
