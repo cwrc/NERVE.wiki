@@ -83,6 +83,7 @@ The current endpoints are.  Note that the last three services are to manipulate 
 **function**: Convert an html document, that was previously converted using the 'to-html' service, back into valid xml.<br><br>
 **input-json parameters**:<br>
 * document: An htmldocument.
+* context: As returned from other endpoints.
 
 **result-json parameters**:<br>
 * document: An xmldocument.
