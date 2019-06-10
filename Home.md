@@ -9,4 +9,4 @@ The end points deal with either tagging the document or manipulating the underly
 2. The server needs to have sqlite installed and available on the path to the servlet server.
 
 ## Installing the service
-The web archive file (.war) and source code are stored in this repository.  The service should be deployed using the .war file which in turn contains all required libraries.  See [this page](https://github.com/cwrc/NERVE/wiki/Installing-.war-file-in-Tomcat-server) for more information.
+The web archive file (.war) and source code are stored in this repository.  The service should be deployed using the .war file which in turn contains all required libraries.  See [this page](https://github.com/cwrc/NERVE/wiki/Installing-.war-file-in-Tomcat-server) for more information.  It is not required to compile the .war before deploying it.
