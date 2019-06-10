@@ -1,0 +1,9 @@
+These instructions assume you have a functioning Tomcat server.  The .war file is pre-compiled and can be found in the git repository at **'/NerveServer/dist/NerveService.war'**.
+
+**1. Checkout repository**
+git clone git@github.com:cwrc/NERVE.git (with key)<br>
+git clone git://github.com/cwrc/NERVE.git (without key)<br>
+
+**2. Deploy by copying archive file**<br>
+Copy the .war file /NERVE/dist/NerveService.war to the $CATALINA_HOME\webapps directory of any Tomcat instance. If the instance is running, the deployment will start instantly as Tomcat unpacks the archive and configures its context path.
+
