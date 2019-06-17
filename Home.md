@@ -10,3 +10,11 @@ The end points deal with either tagging the document or manipulating the underly
 
 ## Installing the service
 The web archive file (.war) and source code are stored in this repository.  The service should be deployed using the .war file which in turn contains all required libraries.  See [this page](https://github.com/cwrc/NERVE/wiki/Installing-.war-file-in-Tomcat-server) for more information.  It is not required to compile the .war before deploying it.
+
+## Project Details
+### Constituent Projects
+There are 3 projects making up the NERVE service, they are:
+1. DocumentNavigator: A specification agnostic parser for xml-like documents.
+2. NERScriber:  A number of read-write classes that use DocumentNavigator for applying the various markups.  The main program logic is found here.
+3. NerveService:  The servlet end points that get deployed on the server.  No transcribing logic is found here, only deployment.
+
