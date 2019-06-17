@@ -12,7 +12,7 @@ The end points deal with either tagging the document or manipulating the underly
 The web archive file (.war) and source code are stored in this repository.  The service should be deployed using the .war file which in turn contains all required libraries.  See [this page](https://github.com/cwrc/NERVE/wiki/Installing-.war-file-in-Tomcat-server) for more information.  It is not required to compile the .war before deploying it.
 
 ## Accessing the service
-Browse to your server page "https://yourserver.com" with the suffix "/NerveService" and the name of the endpoint you wish to access.  For example "https://dh.sharcnet.ca/NerveService/ner".  This will return a json object containing a malformed json exception.  This indicates the service exists and is running.  All services should be accessed with the JS XMLHttpRequest function.  See [endpoint descriptions][https://github.com/cwrc/NERVE/wiki/Endpoint-descriptions] for more details.
+Browse to your server page "https://yourserver.com" with the suffix "/NerveService" and the name of the endpoint you wish to access.  For example "https://dh.sharcnet.ca/NerveService/ner".  This will return a json object containing a malformed json exception.  This indicates the service exists and is running.  All services should be accessed with the JS XMLHttpRequest function.  See [endpoint descriptions](https://github.com/cwrc/NERVE/wiki/Endpoint-descriptions) for more details.
 
 ## Project Details
 ### Constituent Projects
