@@ -32,8 +32,6 @@ The current endpoints are.  Note that the last three services are to manipulate 
 * ner
 * dict-link
 * dict-all
-* to-html
-* to-xml
 * add-entities
 * lookup-entities
 * delete-entities
