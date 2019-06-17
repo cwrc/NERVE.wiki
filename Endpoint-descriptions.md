@@ -69,6 +69,7 @@ The current endpoints are.  Note that the last three services are to manipulate 
 * context: An object file listing tag translations.
 
 ## to-html
+**DEPRECATED**
 **address**: your.server/NerveService/to-html<br><br>
 **function**: Convert the xml document to a valid html document.<br><br>
 **input-json parameters**:<br>
@@ -79,6 +80,7 @@ The current endpoints are.  Note that the last three services are to manipulate 
 * context: An object file listing tag translations.
 
 ## to-xml
+**DEPRECATED**
 **address**: your.server/NerveService/to-xml<br><br>
 **function**: Convert an html document, that was previously converted using the 'to-html' service, back into valid xml.<br><br>
 **input-json parameters**:<br>
