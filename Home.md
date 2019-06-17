@@ -5,7 +5,7 @@ The NERVE web service provides http endpoints to identify and markup xml documen
 The end points deal with either tagging the document or manipulating the underlying database.
 
 ## Prerequisites
-1. The service requires a Java servlet to run.
+1. The service requires a Java servlet server to run.
 2. The server needs to have sqlite installed and available on the path to the servlet server.
 
 ## Installing the service
