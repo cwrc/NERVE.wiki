@@ -68,29 +68,6 @@ The current endpoints are.  Note that the last three services are to manipulate 
 * document: The document with any found tags.
 * context: An object file listing tag translations.
 
-## to-html
-**DEPRECATED**
-**address**: your.server/NerveService/to-html<br><br>
-**function**: Convert the xml document to a valid html document.<br><br>
-**input-json parameters**:<br>
-* document: An xml document.
-
-**result-json parameters**:<br>
-* document: An html document.
-* context: An object file listing tag translations.
-
-## to-xml
-**DEPRECATED**
-**address**: your.server/NerveService/to-xml<br><br>
-**function**: Convert an html document, that was previously converted using the 'to-html' service, back into valid xml.<br><br>
-**input-json parameters**:<br>
-* document: An htmldocument.
-* context: As returned from other endpoints.
-
-**result-json parameters**:<br>
-* document: An xmldocument.
-* context: An object file listing tag translations.
-
 ## add-entities
 **address**: your.server/NerveService/add-entities<br><br>
 **function**: Add entities to the database<br><br>
