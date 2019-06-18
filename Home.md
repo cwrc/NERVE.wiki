@@ -22,4 +22,13 @@ There are 3 projects making up the NERVE service, they are:
 3. NerveService:  The servlet end points that get deployed on the server.  No transcribing logic is found here, only deployment.
 
 ### Local database
-When the service first runs it will create a sqlite database.  The file can be found in the servlet directory under "NerveService/WEB-INF" and it called "nerve.db".
+When the service first runs it will create a sqlite database.  The file can be found in the servlet directory under "NerveService/WEB-INF" and it called "nerve.db".<br>
+The database contains one table called "entities" with the following schema:<br>
+```
+entity varchar(255) NOT NULL
+lemma varchar(128) NOT NULL
+link varchar(255) NOT NULL
+tag varchar(16) NOT NULL
+source varchar(16) NOT NULL
+constraint pk primary key(lemma, tag, source) on conflict replace
+```
