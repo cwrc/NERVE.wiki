@@ -32,3 +32,6 @@ tag varchar(16) NOT NULL
 source varchar(16) NOT NULL
 constraint pk primary key(lemma, tag, source) on conflict replace
 ```
+
+### Context file
+The context file contains information that the services use in order to determine which tags to use.
