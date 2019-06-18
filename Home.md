@@ -15,9 +15,11 @@ The web archive file (.war) and source code are stored in this repository.  The 
 Browse to your server page "https://yourserver.com" with the suffix "/NerveService" and the name of the endpoint you wish to access.  For example "https://dh.sharcnet.ca/NerveService/ner".  This will return a json object containing a malformed json exception.  This indicates the service exists and is running.  All services should be accessed with the JS XMLHttpRequest function.  See [endpoint descriptions](https://github.com/cwrc/NERVE/wiki/Endpoint-descriptions) for more details.
 
 ## Project Details
-### Constituent Projects
+### Constituent projects
 There are 3 projects making up the NERVE service, they are:
 1. DocumentNavigator: A specification agnostic parser for xml-like documents.
 2. NERScriber:  A number of read-write classes that use DocumentNavigator for applying the various markups.  The main program logic is found here.
 3. NerveService:  The servlet end points that get deployed on the server.  No transcribing logic is found here, only deployment.
 
+### Local database
+When the service first runs it will create a sqlite database.  The file can be found in the servlet directory under "NerveService/WEB-INF" and it called "nerve.db".
