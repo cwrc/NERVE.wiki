@@ -38,4 +38,4 @@ The context file contains information that the services use in order to determin
 
 ### Project detials
 * An overview of the service endpoints can be found [here](https://github.com/cwrc/NERVE/wiki/Endpoint-Descriptions-(api)).
-* The implementation details can be found here.
+* The implementation details can be found [here](https://github.com/cwrc/NERVE/wiki/Service-Implementation-Details).
