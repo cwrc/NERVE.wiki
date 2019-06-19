@@ -35,3 +35,7 @@ constraint pk primary key(lemma, tag, source) on conflict replace
 
 ### Context file
 The context file contains information that the services use in order to determine which tags to use.
+
+### Project detials
+* An overview of the service endpoints can be found here.
+* The implementation details can be found here.
