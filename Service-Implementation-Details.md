@@ -29,6 +29,17 @@ forwards the data from ServiceBase.ProcessRequest and pass it to the appropriate
 Add entity tags to a document using NLP entity recognition. Entities will not be added inside of already tagged entities, nor will they be added where they will violate the document schema.
 ### logic
 ![NER service flowchart](https://drive.google.com/uc?id=1Oz-K5bqbyTj4lMUNz2dwCrB75VyBsn-p)
+1. The data is passed into the service from ServiceBase.processRequest.
+2. Each inner text portion of an xml element is processed individually.
+3. If the text is empty, continue with next element.
+4. If any ancestor element is a valid tag in the schema, continue with next element.  This prevents nested tagged elements.
+5. Apply the Stanford NER to the text, this returns a list of new nodes.  The tag names in this list will not necessarily match the schema.
+6. Examine each new element.
+7. Convert the element tag name so that it matches the schema.  This information is found in the context file.
+8. Check if the element is valid is the schema. 
+9. If it is not valid, untag it.
+10. If it is valid, set a default lemma value to be the same as the text value.
+11. Replace the text node 'n' with all the new node elements in the list.
 ## dict-link
 [source]()<br>
 [javadoc](https://cwrc.github.io/NERVE/index.html?ca/sharcnet/nerve/services/LinkDict.html)<br>
