@@ -22,9 +22,13 @@ The three service calls
 )
 forwards the data from ServiceBase.ProcessRequest and pass it to the appropriate service module.  Each service module class inherits from the [ServiceModuleBase](https://cwrc.github.io/NERVE/ca/sharcnet/dh/scriber/encoder/ServiceModuleBase.html) class.  The parent class provides the interface to the document, context, and schema values.  The logic is contained in the child classes, which are described here.
 ## ner
+### links
 [source code](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/nerve/services/NER.java)<br>
 [javadoc](https://cwrc.github.io/NERVE/index.html?ca/sharcnet/nerve/services/NER.html)<br>
+### description
 Add entity tags to a document using NLP entity recognition. Entities will not be added inside of already tagged entities, nor will they be added where they will violate the document schema.
+### logic
+
 ## dict-link
 [source code](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/nerve/services/LinkDict.java)<br>
 [javadoc](https://cwrc.github.io/NERVE/index.html?ca/sharcnet/nerve/services/LinkDict.html)<br>
