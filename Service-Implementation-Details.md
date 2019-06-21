@@ -21,7 +21,7 @@ The three service calls
 , [dict-all](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/nerve/services/AllDict.java)
 )
 forwards the data from ServiceBase.ProcessRequest and pass it to the appropriate service module.  Each service module class inherits from the [ServiceModuleBase](https://cwrc.github.io/NERVE/ca/sharcnet/dh/scriber/encoder/ServiceModuleBase.html) class.  The parent class provides the interface to the document, context, and schema values.  The logic is contained in the child classes, which are described here.
-## ner 
+## NER Service
 ### links
 [source](https://github.com/cwrc/NERVE/blob/master/NERScriber/src/ca/sharcnet/dh/scriber/encoder/servicemodules/EncoderNER.java)<br>
 [javadoc](https://cwrc.github.io/NERVE/index.html?ca/sharcnet/dh/scriber/encoder/servicemodules/EncoderNER.html)<br>
