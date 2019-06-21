@@ -1,5 +1,5 @@
 # Service Base (Parent Class)
-[See source code](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/dh/nerve/services/ServiceBase.java)
+[source code](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/dh/nerve/services/ServiceBase.java)
 ![ServiceBase flowchart](https://drive.google.com/uc?id=1X5ZRc624Joq9JHfH5g-avjV0Ep_flfpF)
 
 All markup services (ner, dict-link, dict-all) use the ServiceBase class as an entry point.  When an [http request](https://github.com/cwrc/NERVE/wiki/XMLHttpRequest-Example) is made the 'processRequest' method.
@@ -11,7 +11,15 @@ Create a new manager object from JSON information. It is this method that verifi
 The document field is required in the JSON input object. The context and schemaURL fields are optional. If the document is not provided then an exception will be thrown. If the 'context' is not provided then the document type will be determined from the 'schema' is available. If no context is available, a default empty schema will be used. If a schema URL is provided then it will be used, otherwise the url will be parsed from the document. If the schema URL return a 302 (redirect) then that url will be used. All other non-200 return codes will throw an exception. 
 
 # Services
+[source code module](https://github.com/cwrc/NERVE/tree/master/NerveService/src/java/ca/sharcnet/nerve/services)<br>
 There are 3 tagging services, _ner_, _dict-link_, and _dict-all_.  They accept a document, insert named entity tags, and then return the marked up document.  A abstracted overview, and description (api) of the services can be found[ here](https://github.com/cwrc/NERVE/wiki/Endpoint-Descriptions-(api)).  The following will describe the implementation details of the services.
 ## ner
+[source code](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/nerve/services/NER.java)<br>
+[javadoc](https://cwrc.github.io/NERVE/index.html?ca/sharcnet/nerve/services/NER.html)<br>
+Add entity tags to a document using NLP entity recognition. Entities will not be added inside of already tagged entities, nor will they be added where they will violate the document schema.
 ## dict-link
+[source code](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/nerve/services/LinkDict.java)<br>
+[javadoc](https://cwrc.github.io/NERVE/index.html?ca/sharcnet/nerve/services/LinkDict.html)<br>
 ## dict-all
+[source code](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/nerve/services/AllDict.java)<br>
+[javadoc](https://cwrc.github.io/NERVE/index.html?ca/sharcnet/nerve/services/AllDict.html)<br>
