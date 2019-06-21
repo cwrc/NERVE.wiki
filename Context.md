@@ -1,46 +1,46 @@
-The **context** file tells the encoder, decoder, and user interface how to behave with a given xml source file.  The context file is formatted as a JSON file.  The remainder of this page will detail what attributes are looked for in the context file.  extraneous attributes are ignored.
-
-First level attributes:
-* name:string -- The name of the context, mostly arbitrary.
-* readFromDictionary:array[string] -- A list of dictionary collections that will be referenced for lemma/link information.
-* tags:array[tagInfo] -- A list of tag information objects used for encoding/decoding; see below.
-* styles:array[string] -- A list of styles that will be loaded into the html document; used by user interface only.
-* schemaName:string -- The url of the schema document to use with this context.  This overrides that one provided by the document.
-
-TagInfo:
-* name:string -- The name of the xml element node.  Must match with the schema if provided.
-* dicitonary:string -- Matches with values in the dictionary "entry" field.
-* lemmaAttribute:string -- The xml attribute name of the lemma value.
-* linkAttribute:string -- The xml attribute name of the link value.
-* nerMap:string -- The xml element node name as it's returned from Standford NER.
-* dialog:string -- The display name in the UI tagname dropdown box.
-* idAttribute:string -- The xml attribute name of the unique identifier.
-* defaults:object -- An object consisting key value pairs {key:string, value:string} where the decoder will insert attributes of name 'key' and value 'value'.
-
-<pre>
+## Description
+The **context** file is used to dictate the behavior of the various services.  It is used primarily to translate tag names between Stanford NER, the SQLite db, and the various schemas.<br>
+## Format
+The context file is in JSON format and contains three first level attributes: name, tags, and tagSourceAttribute.  The name attribute is to identify the schema.  The 'tags' attribute is a list of tags that are emitted by the Stanford NER and/or found in the SQLite db.  The 'tagSourceAttribute' is currently not used, but is a placeholder to indicate what service tagged the element.<br>
+The 'tags' attribute contains a JSON object with each attribute keyname corresponding to a Stanford NER tag.  The values of this object are used to format the elements that are created by the various services; enumerated below.  The services typically create new elements or add attributes to existing elements.  In order to get the element and attribute names correct, this file is referred to.
+* name: the schema tag name used for the xml element.
+* lemmaAttribute: the standard text attribute of the xml element.
+* linkAttribute: the link attribute of the xml element.
+* idAttribute: (currently not used) the attribute for unique identifiers.
+* defaults: default attribute values to be added upon element creation.
+```
 {
-    "name"               : "Orlando", # name of the file, mostly for display
-    "readFromDictionary" : [ # an array of collections (in mysql) that will be used for auto-linking.
-        "custom",
-        "geonames"
-    ],
-    "tags" : [ # an array of valid entity tags.
-        {
-            "name"           : "ORGNAME",         # the actual tag name value as it appears in xml
-            "dictionary"     : "ORGANIZATION",    # the catagory found in the mysql linking database
-            "lemmaAttribute" : "STANDARD",        # the lemma attribute as found in xml
-            "linkAttribute"  : "REF",             # the link attribute as found in xml
-            "nerMap"         : "ORGANIZATION",    # the tag name as returned by standford ner
-            "dialog"         : "PERSON",          # DEPRECATED  
-            "dialog-method"  : "popSearchPerson", # the function to call from the cwrc dialogs
-            "idAttribute"    : "annotationId",    # the attribute to place the uid in (not currently in use)
-            # default attribute values to place in xml if not otherwise specified
-            "defaults"       : {"TITLETYPE": "MONOGRAPHIC"}                 
+    "name"               : "CONTEXT_IDENTIFICATION",
+    "tags" : {
+        "ORGANIZATION": {
+            "name"           : "ORGNAME",
+            "lemmaAttribute" : "STANDARD",
+            "linkAttribute"  : "REF",
+            "idAttribute"    : "annotationID",
+            "defaults"       : {}
+        },
+        "LOCATION": {
+            "name"           : "PLACE",
+            "lemmaAttribute" : "REG",
+            "linkAttribute"  : "REF",
+            "idAttribute"    : "annotationID",
+            "defaults"       : {}
+        },
+        "PERSON": {
+            "name"           : "NAME",
+            "lemmaAttribute" : "STANDARD",
+            "linkAttribute"  : "REF",
+            "idAttribute"    : "annotationID",
+            "defaults"       : {}
+        },
+        "TITLE": {
+            "name"           : "TITLE",
+            "lemmaAttribute" : "REG",
+            "linkAttribute"  : "REF",
+            "idAttribute"    : "annotationID",
+            "defaults"       : {"LEVEL": "MONOGRAPHIC"}
         }
-    ],
-    "styles" : [
-        "orlando" # the css class name to affix to the entity panel when this context is chosen
-    ],
-    "schemaName" : "http://cwrc.ca/schemas/orlando_biography_v2.rng" # the schema associated with this context 
+    },
+    "tagSourceAttribute" : "whoTagged"
 }
-</pre>
+```
