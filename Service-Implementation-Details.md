@@ -12,7 +12,15 @@ The document field is required in the JSON input object. The context and schemaU
 
 # Services
 [source code module](https://github.com/cwrc/NERVE/tree/master/NerveService/src/java/ca/sharcnet/nerve/services)<br>
-There are 3 tagging services, _ner_, _dict-link_, and _dict-all_.  They accept a document, insert named entity tags, and then return the marked up document.  A abstracted overview, and description (api) of the services can be found[ here](https://github.com/cwrc/NERVE/wiki/Endpoint-Descriptions-(api)).  The following will describe the implementation details of the services.
+There are 3 tagging services, _ner_, _dict-link_, and _dict-all_.  They accept a document, insert named entity tags, and then return the marked up document.  A abstracted overview, and description (api) of the services can be found[ here](https://github.com/cwrc/NERVE/wiki/Endpoint-Descriptions-(api)). 
+
+The three service calls 
+(
+[ner](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/nerve/services/NER.java)
+, [dict-link](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/nerve/services/LinkDict.java)
+, [dic-all](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/nerve/services/AllDict.java)
+)
+forwards the data from ServiceBase.ProcessRequest and pass it to the appropriate service module.  Each service module class inherits from the [ServiceModuleBase](https://cwrc.github.io/NERVE/ca/sharcnet/dh/scriber/encoder/ServiceModuleBase.html) class.  The parent class provides the interface to the document, context, and schema values.  The logic is contained in the child classes, which are described here.
 ## ner
 [source code](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/nerve/services/NER.java)<br>
 [javadoc](https://cwrc.github.io/NERVE/index.html?ca/sharcnet/nerve/services/NER.html)<br>
