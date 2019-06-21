@@ -1,11 +1,17 @@
-## Service Base
+# Service Base (Parent Class)
 [See source code](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/dh/nerve/services/ServiceBase.java)
 ![ServiceBase flowchart](https://drive.google.com/uc?id=1X5ZRc624Joq9JHfH5g-avjV0Ep_flfpF)
 
 All markup services (ner, dict-link, dict-all) use the ServiceBase class as an entry point.  When an [http request](https://github.com/cwrc/NERVE/wiki/XMLHttpRequest-Example) is made the 'processRequest' method.
 
-### Process request method
+## Process request method
 [See javadoc](https://cwrc.github.io/NERVE/ca/sharcnet/nerve/services/ServiceBase.html#processRequest-HttpServletRequest-HttpServletResponse-)<br>
 
 Create a new manager object from JSON information. It is this method that verifies the contents of the incoming JSON object and parses out the relevant context and schema information. This is a utility method that the service endpoints will call if they are tagging documents.
 The document field is required in the JSON input object. The context and schemaURL fields are optional. If the document is not provided then an exception will be thrown. If the 'context' is not provided then the document type will be determined from the 'schema' is available. If no context is available, a default empty schema will be used. If a schema URL is provided then it will be used, otherwise the url will be parsed from the document. If the schema URL return a 302 (redirect) then that url will be used. All other non-200 return codes will throw an exception. 
+
+# Services
+There are 3 tagging services, _ner_, _dict-link_, and _dict-all_.  They accept a document, insert named entity tags, and then return the marked up document.  A abstracted overview, and description (api) of the services can be found[ here](https://github.com/cwrc/NERVE/wiki/Endpoint-Descriptions-(api)).  The following will describe the implementation details of the services.
+## ner
+## dict-link
+## dict-all
