@@ -59,8 +59,9 @@ Match entities with do not have a link attribute with entities in the database. 
 7. Copy link information from the first result returned into the node.
 (https://cwrc.github.io/NERVE/ca/sharcnet/dh/scriber/dictionary/Dictionary.html#lookup-java.lang.String-java.lang.String-java.lang.String-java.lang.String-) method.
 
-<a href="../../../../../ca/sharcnet/dh/scriber/dictionary/Dictionary.html#lookup-java.lang.String-java.lang.String-java.lang.String-java.lang.String-">lookup</a>
-
 ## dict-all
 [source code](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/nerve/services/AllDict.java)<br>
 [javadoc](https://cwrc.github.io/NERVE/index.html?ca/sharcnet/nerve/services/AllDict.html)<br>
+### description
+Perform a brute force search of all text in the document that is not currently with a tagged entity. Add tag, lemma, link values from the database to the document if it doesn't violate the schema.
+### logic
