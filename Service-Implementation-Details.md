@@ -44,8 +44,8 @@ Add entity tags to a document using NLP entity recognition. Entities will not be
 10. If it is valid, set a default lemma value to be the same as the text value.
 11. Replace the text node 'n' with all the new node elements in the list.
 ## dict-link
-[source](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/nerve/services/LinkDict.java)<br>
-[javadoc](https://cwrc.github.io/NERVE/index.html?ca/sharcnet/nerve/services/LinkDict.html)<br>
+[source](https://github.com/cwrc/NERVE/blob/master/NERScriber/src/ca/sharcnet/dh/scriber/encoder/servicemodules/EncoderDictLink.java)<br>
+[javadoc](cwrc.github.io/NERVE/index.html?ca/sharcnet/dh/scriber/encoder/servicemodules/EncoderDictLink.html)<br>
 ### description
 Match entities with do not have a link attribute with entities in the database. The link attribute will be added if one is found.
 ### logic
@@ -60,8 +60,8 @@ Match entities with do not have a link attribute with entities in the database. 
 (https://cwrc.github.io/NERVE/ca/sharcnet/dh/scriber/dictionary/Dictionary.html#lookup-java.lang.String-java.lang.String-java.lang.String-java.lang.String-) method.
 
 ## dict-all
-[source](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/nerve/services/AllDict.java)<br>
-[javadoc](https://cwrc.github.io/NERVE/index.html?ca/sharcnet/nerve/services/AllDict.html)<br>
+[source](https://github.com/cwrc/NERVE/blob/master/NERScriber/src/ca/sharcnet/dh/scriber/encoder/servicemodules/EncoderDictAll.java)<br>
+[javadoc](cwrc.github.io/NERVE/index.html?ca/sharcnet/dh/scriber/encoder/servicemodules/EncoderDictAll.html)<br>
 ### description
 Perform a brute force search of all text in the document that is not currently with a tagged entity. Add tag, lemma, link values from the database to the document if it doesn't violate the schema.
 ### logic
