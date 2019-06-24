@@ -49,6 +49,10 @@ Add entity tags to a document using NLP entity recognition. Entities will not be
 ### description
 Match entities with do not have a link attribute with entities in the database. The link attribute will be added if one is found.
 ### logic
+5. Lookup in the database using the [Dictionary.lookup](https://cwrc.github.io/NERVE/ca/sharcnet/dh/scriber/dictionary/Dictionary.html#lookup-java.lang.String-java.lang.String-java.lang.String-java.lang.String-) method.
+
+<a href="../../../../../ca/sharcnet/dh/scriber/dictionary/Dictionary.html#lookup-java.lang.String-java.lang.String-java.lang.String-java.lang.String-">lookup</a>
+
 ## dict-all
 [source code](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/nerve/services/AllDict.java)<br>
 [javadoc](https://cwrc.github.io/NERVE/index.html?ca/sharcnet/nerve/services/AllDict.html)<br>
