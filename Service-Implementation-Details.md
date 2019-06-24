@@ -65,6 +65,7 @@ Match entities with do not have a link attribute with entities in the database. 
 ### description
 Perform a brute force search of all text in the document that is not currently with a tagged entity. Add tag, lemma, link values from the database to the document if it doesn't violate the schema.
 ### logic
+![dict-link service flowchart](https://drive.google.com/uc?id=1X7qtI-YdfHU6eGtCm6lsc6BtkJOQ1z1h)<br>
 1. Examine each inner text node in the document.
 2. If the text node is a decedent of a tagged entity, continue at (1).
 3. Search all possible combinations of words for an entity in the database.  For example "Toronto Ontario Canada" will search for "Toronto", "Ontario", "Canada", "Toronto Ontario", "Ontario Canada", and "Toronto Ontario Canada".  The longest match is kept.
