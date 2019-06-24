@@ -49,8 +49,15 @@ Add entity tags to a document using NLP entity recognition. Entities will not be
 ### description
 Match entities with do not have a link attribute with entities in the database. The link attribute will be added if one is found.
 ### logic
-![dict-link service flowchart](https://drive.google.com/uc?id=1iGIWQtQOvlN3rDWmobv0WRiOq2VM4hTf)
-5. Lookup in the database using the [Dictionary.lookup](https://cwrc.github.io/NERVE/ca/sharcnet/dh/scriber/dictionary/Dictionary.html#lookup-java.lang.String-java.lang.String-java.lang.String-java.lang.String-) method.
+![dict-link service flowchart](https://drive.google.com/uc?id=1iGIWQtQOvlN3rDWmobv0WRiOq2VM4hTf)<br>
+1. The data is passed into the service from ServiceBase.processRequest.
+2. For each tag field 't' in the context, usually {organization, location, person, title}.
+3. For each element in the document of type 't'.
+4. If the node is already linked continue at (2).
+5. Lookup the node in the dictionary using the [Dictionary.lookup](https://cwrc.github.io/NERVE/ca/sharcnet/dh/scriber/dictionary/Dictionary.html#lookup-java.lang.String-java.lang.String-java.lang.String-java.lang.String-) method.. Lookup includes node text and tagname.  Lemma is included if present.
+6. If any result is found.
+7. Copy link information from the first result returned into the node.
+(https://cwrc.github.io/NERVE/ca/sharcnet/dh/scriber/dictionary/Dictionary.html#lookup-java.lang.String-java.lang.String-java.lang.String-java.lang.String-) method.
 
 <a href="../../../../../ca/sharcnet/dh/scriber/dictionary/Dictionary.html#lookup-java.lang.String-java.lang.String-java.lang.String-java.lang.String-">lookup</a>
 
