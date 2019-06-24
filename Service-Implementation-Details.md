@@ -1,5 +1,8 @@
 # Service Base (Parent Class)
-[source code](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/dh/nerve/services/ServiceBase.java)
+[source](https://github.com/cwrc/NERVE/blob/master/NerveService/src/java/ca/sharcnet/dh/nerve/services/ServiceBase.java)<br>
+
+The ServiceBase class prepares the input for the services.  All services accept a document, a context, and a schema.  If the document is missing an exception is thrown.  If the context is missing a default context is used.  If the schema is missing a default schema is used.  The default schema and context are based on the schema attribute in the document.  If this is missing an empty context/schema is used.
+
 ![ServiceBase flowchart](https://drive.google.com/uc?id=1X5ZRc624Joq9JHfH5g-avjV0Ep_flfpF)
 
 All markup services (ner, dict-link, dict-all) use the ServiceBase class as an entry point.  When an [http request](https://github.com/cwrc/NERVE/wiki/XMLHttpRequest-Example) is made the 'processRequest' method.
