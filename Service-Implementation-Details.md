@@ -49,7 +49,7 @@ Add entity tags to a document using NLP entity recognition. Entities will not be
 ### description
 Match entities with do not have a link attribute with entities in the database. The link attribute will be added if one is found.
 ### logic
-![dict-link service flowchart](https://drive.google.com/uc?id=1iGIWQtQOvlN3rDWmobv0WRiOq2VM4hTf)<br>
+![dict-link service flowchart](https://drive.google.com/uc?id=1PzdO1dIh-ZJhTIHHcqCgLYWw90FJN6mG)<br>
 1. The data is passed into the service from ServiceBase.processRequest.
 2. For each tag field 't' in the context, usually {organization, location, person, title}.
 3. For each element in the document of type 't'.
