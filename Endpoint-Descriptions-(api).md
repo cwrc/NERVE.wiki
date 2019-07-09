@@ -27,7 +27,7 @@ function postJSON(url, json) {
 ```
 
 # Endpoints
-The current endpoints are.  Note that the last three services are to manipulate the underlying database and are not strictly required.  The database it's self can be found in the web application under /WEB-INF/nerve.db.  The xmlhttprequest will return status code 200 if the operation was a success.  If the operation wasn't a success a json object with the parameter "message" will be returned.
+The current endpoints are.  Note that the last three services are to manipulate the underlying database and are not strictly required.  The database it's self can be found in the web application under /WEB-INF/nerve.db.  The xmlhttprequest will return status code 200 if the operation was a success.  If the operation wasn't a success a json object with the parameter "message" will be returned.  A missing parameter will return a status code of 400 with a message.  An uncaught exception will have a status code of 500 with the exception attached.
 
 * ner
 * dict-link
