@@ -27,6 +27,7 @@ forwards the data from ServiceBase.ProcessRequest and pass it to the appropriate
 ## NER Service
 ### links
 [source](https://github.com/cwrc/NERVE/blob/master/NERScriber/src/ca/sharcnet/dh/scriber/encoder/servicemodules/EncoderNER.java)<br>
+[api](https://github.com/cwrc/NERVE/wiki/Endpoint-Descriptions-(api)#ner)<br>
 [javadoc](https://cwrc.github.io/NERVE/index.html?ca/sharcnet/dh/scriber/encoder/servicemodules/EncoderNER.html)<br>
 ### description
 Add entity tags to a document using NLP entity recognition. Entities will not be added inside of already tagged entities, nor will they be added where they will violate the document schema.
