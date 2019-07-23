@@ -1,14 +1,14 @@
 These instructions assume you have a functioning Tomcat server.  The .war file is pre-compiled and can be found in the git repository at **'/NerveServer/dist/NerveService.war'**.
 
-**1 option a. Checkout repository**<br>
+**1a) Checkout repository**<br>
 git clone git@github.com:cwrc/NERVE.git (with key)<br>
 git clone git://github.com/cwrc/NERVE.git (without key)<br>
 
-** 1 option b. Download the war file<br>
+**1b) Download the war file**<br>
 wget https://github.com/cwrc/NERVE/raw/master/dist/NerveService.war
 
-**2. Deploy by copying archive file**<br>
+**2) Deploy by copying archive file**<br>
 Copy the .war file /NERVE/dist/NerveService.war to the $CATALINA_HOME\webapps directory of any Tomcat instance. If the instance is running, the deployment will start instantly as Tomcat unpacks the archive and configures its context path.
 
-**3. Access web service**<br>
+**3) Access web service**<br>
 The web service will now be located at http://yourserver.com/NERVESERVER/, which will be the root address for the endpoints.
