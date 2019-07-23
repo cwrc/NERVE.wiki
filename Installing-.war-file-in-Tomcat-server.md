@@ -12,3 +12,6 @@ Copy the .war file /NERVE/dist/NerveService.war to the $CATALINA_HOME\webapps di
 
 **3) Access web service**<br>
 The web service will now be located at http://yourserver.com/NERVESERVER/, which will be the root address for the endpoints.
+
+**4) Test deployment**
+Brows to http://yourserver.com/NERVESERVER/test.html and click on "Run Functional Tests" to test the deployment.
