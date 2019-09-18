@@ -41,7 +41,7 @@ The current endpoints are.  Note that the last three services are to manipulate 
 **function**: Add entity tags to a document using NLP entity recognition.  Entities will not be added inside of already tagged entities, nor will they be added where they will violate the document schema.<br><br>
 **input-json parameters**:<br>
 * document: An xml document as the source for markup. 
-* context: A JSON object in the [context format](https://github.com/cwrc/NERVE/wiki/Context)
+* context: A JSON object in the [context format](https://github.com/cwrc/NERVE/wiki/Context) (optional)
 
 **result-json parameters**:<br>
 * document: The document with any found tags.
