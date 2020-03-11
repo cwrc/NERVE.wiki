@@ -1,3 +1,5 @@
+***See the included Dockerfile for a build example, the following is obsolete.***
+
 These instructions assume you have a functioning Tomcat server.  The .war file is pre-compiled and can be found in the git repository at **'/NerveServer/dist/NerveService.war'**.
 
 **1a) Checkout repository**<br>
